@@ -1,0 +1,86 @@
+[
+    {
+        "id": "101",
+        "category": "food",
+        "name": "Молоко 3.2%",
+        "price": 95.0,
+        "cost_price": 60.0,
+        "expiration_date": "2026-12-15",
+        "size": "",
+        "season": "",
+        "quantity": 110,
+        "sale_date": "2026-12-01"
+    },
+    {
+        "id": "201",
+        "category": "clothing",
+        "name": "Куртка зимняя",
+        "price": 8900.0,
+        "cost_price": 4800.0,
+        "expiration_date": "",
+        "size": "L",
+        "season": "Зима",
+        "quantity": 4,
+        "sale_date": "2026-12-01"
+    },
+    {
+        "id": "102",
+        "category": "food",
+        "name": "Сыр Российский",
+        "price": 680.0,
+        "cost_price": 430.0,
+        "expiration_date": "2027-01-20",
+        "size": "",
+        "season": "",
+        "quantity": 35,
+        "sale_date": "2026-12-02"
+    },
+    {
+        "id": "202",
+        "category": "clothing",
+        "name": "Свитер шерстяной",
+        "price": 3400.0,
+        "cost_price": 1700.0,
+        "expiration_date": "",
+        "size": "M",
+        "season": "Зима",
+        "quantity": 9,
+        "sale_date": "2026-12-02"
+    },
+    {
+        "id": "103",
+        "category": "food",
+        "name": "Кофе зерновой 1кг",
+        "price": 1450.0,
+        "cost_price": 920.0,
+        "expiration_date": "2027-06-10",
+        "size": "",
+        "season": "",
+        "quantity": 22,
+        "sale_date": "2026-12-03"
+    },
+    {
+        "id": "201",
+        "category": "clothing",
+        "name": "Куртка зимняя",
+        "price": 8900.0,
+        "cost_price": 4800.0,
+        "expiration_date": "",
+        "size": "XL",
+        "season": "Зима",
+        "quantity": 5,
+        "sale_date": "2026-12-04"
+    },
+    {
+        "id": "202",
+        "category": "clothing",
+        "name": "Свитер шерстяной",
+        "price": 3400.0,
+        "cost_price": 1700.0,
+        "expiration_date": "",
+        "size": "S",
+        "season": "Зима",
+        "quantity": 18,
+        "sale_date": "2026-12-05"
+    }
+]
